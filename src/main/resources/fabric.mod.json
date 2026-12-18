@@ -4,11 +4,15 @@
   "version": "${version}",
   "name": "Treasure Villages (Omar)",
   "description": "Adds new treasure-themed villages to Minecraft worlds.",
-  "authors": ["Omar"],
+  "authors": [
+    "Omar"
+  ],
   "license": "MIT",
   "environment": "*",
   "entrypoints": {
-    "main": ["com.omar.treasurevillages.TreasureVillages"]
+    "main": [
+      "com.omar.treasurevillages.TreasureVillages"
+    ]
   },
   "depends": {
     "fabricloader": ">=0.18.1",
